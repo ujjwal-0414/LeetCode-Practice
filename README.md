@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0520-detect-capital) |
 | [0796-rotate-string](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0796-rotate-string) |
+| [0940-distinct-subsequences-ii](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0509-fibonacci-number) |
+| [0940-distinct-subsequences-ii](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
 ## Recursion
 |  |
 | ------- |
