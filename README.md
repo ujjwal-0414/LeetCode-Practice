@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0282-expression-add-operators](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0282-expression-add-operators) |
 | [0509-fibonacci-number](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0633-sum-of-square-numbers) |
 | [1922-count-good-numbers](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/1922-count-good-numbers) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0242-valid-anagram) |
+| [0282-expression-add-operators](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0520-detect-capital) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0216-combination-sum-iii) |
+| [0282-expression-add-operators](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0282-expression-add-operators) |
 ## Algorithm X
 |  |
 | ------- |
