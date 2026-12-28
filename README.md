@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0268-missing-number) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0240-search-a-2d-matrix-ii) |
@@ -413,4 +415,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0037-sudoku-solver) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ujjwal-0414/LeetCode-Practice/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
